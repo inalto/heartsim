@@ -4,6 +4,8 @@ All notable changes to heartsim are documented here. Format: Keep a Changelog; v
 
 ## [Unreleased]
 
+## [0.27.1] — 2026-11-28
+
 ### Fixed
 - A `.hs` case file has the same bytes on Windows as on Linux and macOS: it, a library `index.ron` and a saved rhythm are
   written with LF line ends, and the zip headers always name Unix as the system that made the file. 0.27.0 on Windows wrote
